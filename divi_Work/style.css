@@ -1,0 +1,16 @@
+.form-container {
+     width: 300px;
+     margin:auto;
+     padding: 20px;
+     
+}
+body{
+   background-image: url('https://img.magnific.com/premium-photo/gaming-concept-joystick-color_93675-50609.jpg?semt=ais_hybrid&w=740&q=80');
+   background-repeat:no-repeat;
+   background-size:cover;
+   background-position:center;
+   	
+}
+.game-details-heading {
+    text-align: center;
+}
